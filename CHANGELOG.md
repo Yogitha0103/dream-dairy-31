@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [6ebd57a] - 2026-12-31 12:49:03 IST
+
+- **Progression**: `fddd044` --> `6ebd57a`
+- **Old Commit Hash**: `fddd044`
+- **New Commit Hash**: `6ebd57a`
+- **Timestamp (IST)**: `2026-12-31 12:49:03 IST`
+- **Commit Message**: `login and profile`
+
+### Progression Summary
+Added the pastel purple, lavender, white, and cream Material 3 theme with light and dark mode support in `app_theme.dart`.
+Built the 6-page responsive Dream Dairy app (`Home`, `My Dreams`, `Record Dream`, `Insights`, `Reflection`, and `Profile`) using a desktop `NavigationRail` and mobile `NavigationBar` + drawer.
+Added the swipeable 3-page `OnboardingScreen` with Skip, Next, and Get Started actions persisted via `shared_preferences`.
+Implemented local `AuthService`, `UserAccount`, `AuthScreen` (sign up, log in, guest access), and private per-user dream storage scoping.
+
+### Keylogger Report
+`setup/keylogger/Windows/logs/2026-12-31__12-00-10.log` (1.5 KB) captures the full session leading up to this commit.
+It records the prompts for repository inspection, pastel theme design, 6-page responsive navigation, onboarding flow, and login/signup/profile with guest access.
+It ends with `git add .` and invoking the commit-progression-changelog-builder skill with `"login and profile"`.
+The log activity closely matches the staged Flutter source files committed in `6ebd57a`.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
